@@ -1,0 +1,35 @@
+{
+  "evidence_id": "ev_3f673fe6ca5bcaa74baf630432e53449bab5d61b8d56b9c1b6b32747cdbf888b",
+  "evidence_format": 2,
+  "subject": {
+    "identity": {
+      "kind": "file",
+      "sha256": "746ee5ee24f69131e9872e5c22d265503ad8635077d05f4e8579692859c1403b",
+      "selection": null,
+      "format": "directory",
+      "architecture": null
+    },
+    "name": "chunks",
+    "local_path": "/tmp/nova-ref/chunks"
+  },
+  "provider": {
+    "id": "rea-javascript-application",
+    "name": "REA JavaScript application analyzer",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "reconstructed_chunks_count": 21,
+  "reconstructed_modules": [
+    "11761 (VPS Page Root)",
+    "21799 (OS Selection Grid)",
+    "8865 (VPS Plans & Locations Data)",
+    "55672 (Navbar, Promo Banner, Confetti, Mega-Dropdowns)",
+    "28129 (Discord Banner & 4-Column Footer)",
+    "59682 (WebGL Interactive 3D Globe & World Map Locations)",
+    "79872 (Advanced Features Bento & Default Grid + DDoS SVG Chart)",
+    "66144 (Panel Showcase Auto-Advancing Tabs)",
+    "9542 (Live Multi-Currency Selector & FX Converter)",
+    "61428 (Sticky Minecraft Render + Animated FAQ Accordion)",
+    "31713 (Homepage Hero 3D Text Rotator & Simple Pricing Cards)"
+  ]
+}
