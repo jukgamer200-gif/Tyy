@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --radius: 0.625rem;
+  /* Self-hosted fonts (@fontsource) — bundled at build time, no runtime network dependency */
+  --font-geist-sans: "Geist", "Quicksand", system-ui, sans-serif;
+  --font-geist-mono: "Geist Mono", ui-monospace, monospace;
+  --font-orbitron: "Orbitron", "Geist", sans-serif;
+  --font-quicksand: "Quicksand", "Geist", sans-serif;
+  --background: #ffffff;
+  --foreground: #252525;
+  --icon-primary: #3b82f6;
+  --color-primary: #343434;
+  --color-secondary: #f7f7f7;
+  --button-primary: #3b82f6;
+  --text-button-primary: #ffffff;
+  --card-primary: #ffffff;
+  --text-card-primary: #252525;
+  --border-primary: #b3b3b37c;
+  --border-secondary: #3b82f634;
+  --text-secondary: #3b82f6;
+  --icon-text-primary: #3b82f6;
+  --hover-gradient: radial-gradient(50% 50% at 50% 100%, #3b82f649 0%, transparent 100%);
+  --globe-base-color-r: 1;
+  --globe-base-color-g: 1;
+  --globe-base-color-b: 1;
+  --globe-marker-color-r: 0.8;
+  --globe-marker-color-g: 0.2;
+  --globe-marker-color-b: 0.2;
+  --globe-glow-color-r: 1;
+  --globe-glow-color-g: 1;
+  --globe-glow-color-b: 1;
+}
+
+.dark {
+  --background: #0a0b0f;
+  --foreground: #fbfbfb;
+  --icon-primary: #3b82f6;
+  --color-primary: #ebebeb;
+  --color-secondary: #454545;
+  --button-primary: #3b82f6;
+  --text-button-primary: #fbfbfb;
+  --card-primary: #3b82f64d;
+  --text-card-primary: #fbfbfb;
+  --border-primary: rgba(255, 255, 255, 0.11);
+  --border-secondary: #3b82f666;
+  --text-secondary: #3b82f6;
+  --icon-text-primary: #3b82f6;
+  --hover-gradient: radial-gradient(50% 50% at 50% 100%, #3b82f640 0%, transparent 100%);
+  --globe-base-color-r: 0.1;
+  --globe-base-color-g: 0.2;
+  --globe-base-color-b: 0.3;
+  --globe-marker-color-r: 0.231;
+  --globe-marker-color-g: 0.51;
+  --globe-marker-color-b: 0.965;
+  --globe-glow-color-r: 0.1;
+  --globe-glow-color-g: 0.2;
+  --globe-glow-color-b: 0.3;
+}
+
+.orbitron-font {
+  font-family: var(--font-orbitron), "Orbitron", sans-serif;
+}
+
+.icon-primary {
+  color: var(--icon-primary);
+}
+
+.color-primary {
+  color: var(--color-primary);
+}
+
+.button-primary {
+  background-color: var(--button-primary);
+  color: var(--text-button-primary);
+}
+
+.text-button-primary {
+  color: var(--text-button-primary);
+}
+
+.card-primary {
+  background-color: var(--card-primary);
+}
+
+.text-card-primary {
+  color: var(--text-card-primary);
+}
+
+.border-primary {
+  border-color: var(--border-primary);
+}
+
+.border-secondary {
+  border-color: var(--border-secondary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.icon-text-primary {
+  color: var(--icon-text-primary);
+}
+
+.text-icon-text-primary {
+  color: var(--icon-text-primary);
+}
+
+.text-icon-primary {
+  color: var(--icon-primary);
+}
+
+.hover-gradient {
+  background-image: var(--hover-gradient);
+}
+
+.hover\:hover-gradient:hover {
+  background-image: var(--hover-gradient);
+}
+
+.hover\:border-secondary:hover {
+  border-color: var(--border-secondary);
+}
+
+.blob-primary {
+  background-color: var(--icon-primary);
+  fill: var(--icon-primary);
+  opacity: 0.18;
+}
+
+.blob-secondary {
+  background-color: var(--icon-primary);
+  opacity: 0.1;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-geist-sans);
+  }
+}
